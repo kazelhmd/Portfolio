@@ -1,0 +1,123 @@
+body {
+    margin: 0%;
+    font-family: "DM Sans", sans-serif;
+    color: #49382d;
+}
+.orange-italic {
+    font-style: italic;
+    color:#ad7657;
+}
+
+header {
+    #nom {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    font-size: 16px;
+    padding: 1% 2%;
+    top: 0%;
+    background-color: #eee6da;
+    display: flex;
+    border-bottom:1px solid rgb(22 21 18 / 20%);
+    justify-content: space-between;
+    align-items: center;
+
+
+    .entete {
+        
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+        padding: 0% 9%;
+        width: 30%;
+        a {
+            color: #49382d;
+            text-decoration: none ;
+            &:hover{
+                color: #b99a7a;;
+            }
+        }
+    }
+}
+
+.principal {
+    padding: 3em 2em;
+    background-color: #eee6da;;
+    
+    .haut-principal {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 40%;
+        font-size: 13px;
+    }
+    .centre-principal {
+        padding-left: 3%;
+        font-size: 55px;
+        line-height: 2em;
+        letter-spacing: 0em;
+        width: 70%;
+        text-align: right;
+        h1 {
+            margin-bottom: 0%;
+        }
+        .important {
+            font-size: 80px;
+            margin-top: 0%;
+            font-family: "Instrument Serif", serif;
+        }
+    }
+    .bottom-principal {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 50%;
+        margin-left: 45%;
+        p {
+            width: 18em;
+        }
+        a {
+            text-decoration: none;
+            font-size: 30px;
+            color: #49382d;
+            border: #49382d solid 2px;
+            box-sizing: border-box;
+            padding: 0.5em;
+            border-radius: 100%;
+            transition: color 500ms ease, background 500ms ease, transform 500ms ease;
+            &:hover {
+                background-color: #49382d;
+                color: #b99a7a;
+                transform: rotate(90deg);
+            }
+        }
+    }
+
+}
+
+.projets {
+    padding-top: 5em;
+    background-color: #D6C3AD;
+    .mes-projets {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 100%;
+        .projet{
+            width: 30%;
+            box-sizing: border-box;
+            background-color: #c1aa92;
+            border-radius: 1em ;
+            padding: 0.3em;
+            img {
+                width: 100%;
+                border-radius: 1em
+            }
+            &:hover {
+                transform: scale(1.035);
+                cursor: pointer;
+            }
+        }
+    }
+}

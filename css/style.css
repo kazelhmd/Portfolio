@@ -1,0 +1,121 @@
+body {
+  margin: 0%;
+  font-family: "DM Sans", sans-serif;
+  color: #49382d;
+}
+
+.orange-italic {
+  font-style: italic;
+  color: #ad7657;
+}
+
+header #nom {
+  font-size: 20px;
+  font-weight: bold;
+}
+header {
+  font-size: 16px;
+  padding: 1% 2%;
+  top: 0%;
+  background-color: #eee6da;
+  display: flex;
+  border-bottom: 1px solid rgba(22, 21, 18, 0.2);
+  justify-content: space-between;
+  align-items: center;
+}
+header .entete {
+  align-items: center;
+  display: flex;
+  justify-content: space-around;
+  padding: 0% 9%;
+  width: 30%;
+}
+header .entete a {
+  color: #49382d;
+  text-decoration: none;
+}
+header .entete a:hover {
+  color: #b99a7a;
+}
+
+.principal {
+  padding: 3em 2em;
+  background-color: #eee6da;
+}
+.principal .haut-principal {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  width: 40%;
+  font-size: 13px;
+}
+.principal .centre-principal {
+  padding-left: 3%;
+  font-size: 55px;
+  line-height: 2em;
+  letter-spacing: 0em;
+  width: 70%;
+  text-align: right;
+}
+.principal .centre-principal h1 {
+  margin-bottom: 0%;
+}
+.principal .centre-principal .important {
+  font-size: 80px;
+  margin-top: 0%;
+  font-family: "Instrument Serif", serif;
+}
+.principal .bottom-principal {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 50%;
+  margin-left: 45%;
+}
+.principal .bottom-principal p {
+  width: 18em;
+}
+.principal .bottom-principal a {
+  text-decoration: none;
+  font-size: 30px;
+  color: #49382d;
+  border: #49382d solid 2px;
+  box-sizing: border-box;
+  padding: 0.5em;
+  border-radius: 100%;
+  transition: color 500ms ease, background 500ms ease, transform 500ms ease;
+}
+.principal .bottom-principal a:hover {
+  background-color: #49382d;
+  color: #b99a7a;
+  transform: rotate(90deg);
+}
+
+.projets {
+  padding-top: 5em;
+  background-color: #D6C3AD;
+}
+.projets .mes-projets {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  width: 100%;
+}
+.projets .mes-projets .projet {
+  width: 30%;
+  box-sizing: border-box;
+  background-color: #c1aa92;
+  border-radius: 1em;
+  padding: 0.3em;
+}
+.projets .mes-projets .projet img {
+  width: 100%;
+  border-radius: 1em;
+}
+.projets .mes-projets .projet:hover {
+  transform: scale(1.035);
+  cursor: pointer;
+}
+
+/*# sourceMappingURL=style.css.map */
