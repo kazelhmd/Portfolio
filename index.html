@@ -32,7 +32,7 @@
                 <p>Sites créatifs, interfaces fluides et produits digitaux performants.</p>
                 <a href="#projet">→</a>
             </div>
-        </div >
+        </div>
 
         <div class="projets" id="projet">
             <div class="haut-projet">
@@ -40,25 +40,156 @@
             </div>
             <div class="mes-projets">
                 <div class="projet">
-                    <img src="ressources/img/patisserie.png" alt="">
-                    <h2>Interface Patisserie</h2>
-                    <p>Back-end en cours...</p>
-                    <div>
-                        <div class="langages">
-                            <p>PHP</p>
-                        </div>
+                    <video controls src="ressources/img/demo-patisserie.webm" ></video>
+                    
+                    <h2>Site Patisserie</h2>
+                    <p class="description">
+                        Site de commande de patisserie. Ce site est un projet d'entraînement qui a été effectué pour concrétisé mes compétences côté front comme back.
+
+                    </p>
+                    <div class="langages">
+                        <ul>
+                            <li>PHP</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
 
                     </div>
                     
                 </div>
-                <div class="projet"></div>
-                <div class="projet"></div>
+                <div class="projet">
+                    <video controls src="ressources/img/site-peche.webm" ></video>
+                    
+                    <h2>Site de réparation pêche</h2>
+                    <p class="description">
+                        Site statique de réparation de canne à pêche. C'est un projet d'entraînement que j'ai commencé pendant 
+                        ma deuxième année de Licence informatique pour pratiquer l'intégration web.
+
+
+                    </p>
+                    <div class="langages">
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                        </ul>
+
+                    </div>
+                </div>
             </div>
         </div>
-        
 
+        <div class="a-propos">
+            <div class="haut-a-propos">
+                <p >(À PROPOS) </p>
+                <h2>Du code <span class="orange-italic">propre,<br/></span>des idées vivantes.</h2>
+            </div>
+            
+            <div class="description-a-propos">
+                <div class="description">
+                    <p>Je suis Kazël, étudiant en BUT3 informatique. Passionné de développement web, je cherche un stage afin de mettre en pratique mes compétences.</p>
+                    <p>À la croisée du design et de la technologie, j’accorde autant d’importance à la qualité du code qu’aux détails qui donnent vie à une interface.</p>
+                </div>
+                <div class="button-parcours">
+                    <button onclick="parcours()" id="parcours">DÉCOUVRIR MON PARCOURS</button>
+                </div>
+            </div>
+            <div id="mon-parcours"></div>
+        </div>
+        <span class="trait"></span>
+
+        <div class="expertises">
+            <p class="titre-expertises">( EXPERTISES )</p>
+
+            <div class="liste-expertises">
+                <div class="expertise">
+                    <p class="numero">01</p>
+                    <h2>Développement front-end</h2>
+                </div>
+                <div class="expertise">
+                    <p class="numero">02</p>
+                    <h2>Sites & e-commerce</h2>
+                </div>
+                <div class="expertise">
+                    <p class="numero">03</p>
+                    <h2>Creative development</h2>
+                </div>
+                <div class="expertise">
+                    <p class="numero">04</p>
+                    <h2>Intégration & API</h2>
+                </div>
+            </div>
+        </div>
+            
+        <footer class="pied-de-page">
+            <span class="trait-footer"></span>
+            <div class="contenu-footer">
+                <p>© 2026 Kazël HAMIDOUNI</p>
+
+                <nav class="liens-footer">
+                    <a href="https://www.linkedin.com/in/kaz%C3%ABl-hamidouni-a175713a7/" target="_blank">LinkedIn</a>
+                    <a href="https://github.com/kazelhmd" target="_blank">GitHub</a>
+                </nav>
+
+                <a href="#nom" class="retour-haut">Retour en haut ↑</a>
+            </div>
+        </footer>
         
     </body>
+    
+    <script>
+        function parcours() {
+            let button = document.getElementById('parcours')
+            let contenu = document.getElementById('mon-parcours')
+
+            if(contenu.innerHTML.trim() == ''){
+                button.innerText = 'MASQUER MON PARCOURS'
+                contenu.innerHTML = `
+                <p class="titre-parcours">( PARCOURS SCOLAIRE )</p>
+                <span class="trait"></span>
+
+                <div class="diplome">
+                    <p class="numero">01</p>
+                    <div class="titre">
+                        <p class="annee">2024</p>
+                        <h3>Baccalauréat</h3>
+                    </div>
+                    <div class="ecole">
+                        <p class="lieu">Lycée du nord · MTSANGADOUA</p>
+                        <p class="detail">Spécialités mathématiques et physique-chimie.</p>
+                    </div>
+                </div>
+
+                <div class="diplome">
+                    <p class="numero">02</p>
+                    <div class="titre">
+                        <p class="annee">2024—2026</p>
+                        <h3>L1-L2 informatique</h3>
+                    </div>
+                    <div class="ecole">
+                        <p class="lieu">Faculté de science et technologies · Vandœuvre</p>
+                        <p class="detail">POO en java, développement d'applications web et algorithme.</p>
+                    </div>
+                </div>
+
+                <div class="diplome">
+                    <p class="numero">03</p>
+                    <div class="titre">
+                        <p class="annee">2026—2027</p>
+                        <h3>Bachelor Développement Web</h3>
+                    </div>
+                    <div class="ecole">
+                        <p class="lieu">IUT Nancy-charlemagne · Nancy</p>
+                        <p class="detail">Intégration web, back-end php et gestion de projets digitaux.</p>
+                    </div>
+                </div>
+                    `
+            }else {
+                button.innerText = 'DÉCOUVRIR MON PARCOURS'
+                contenu.innerHTML=''
+            }
+        }
+    </script>
 
 
 </html>

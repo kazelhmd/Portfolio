@@ -93,8 +93,13 @@ header .entete a:hover {
 }
 
 .projets {
-  padding-top: 5em;
+  padding-top: 3em;
+  padding-bottom: 3em;
   background-color: #D6C3AD;
+}
+.projets .haut-projet {
+  margin-left: 2em;
+  font-weight: bold;
 }
 .projets .mes-projets {
   display: flex;
@@ -103,19 +108,216 @@ header .entete a:hover {
   width: 100%;
 }
 .projets .mes-projets .projet {
+  border: #49382d solid 1px;
   width: 30%;
   box-sizing: border-box;
-  background-color: #c1aa92;
+  background-color: burlywood;
   border-radius: 1em;
-  padding: 0.3em;
+  padding: 1em;
 }
-.projets .mes-projets .projet img {
+.projets .mes-projets .projet video {
+  border: #49382d solid 1px;
   width: 100%;
   border-radius: 1em;
 }
 .projets .mes-projets .projet:hover {
   transform: scale(1.035);
   cursor: pointer;
+}
+.projets .mes-projets .projet ul {
+  padding: 0%;
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.projets .mes-projets .projet ul li {
+  background-color: #49382d;
+  color: #D6C3AD;
+  padding: 0.5em;
+  border-radius: 0.8em;
+  margin-right: 1em;
+}
+
+.a-propos .haut-a-propos {
+  margin-left: 20em;
+}
+.a-propos .haut-a-propos h2 {
+  font-size: 4em;
+  line-height: 1em;
+}
+.a-propos {
+  padding: 3em 2em;
+  background-color: #eee6da;
+}
+.a-propos:first-child() {
+  margin-left: 10em;
+}
+.a-propos .description-a-propos {
+  width: 50%;
+  margin-left: 45%;
+}
+.a-propos .description-a-propos .description {
+  display: flex;
+  flex-direction: row;
+  font-size: 13px;
+}
+.a-propos .button-parcours {
+  width: 100%;
+  text-align: right;
+}
+.a-propos button {
+  background-color: #eee6da;
+  border: none;
+  border-bottom: black 1px solid;
+  transition: transform 300ms ease;
+}
+.a-propos button:hover {
+  transform: scale(1.02);
+}
+
+#mon-parcours {
+  margin: 3em 2em 0 25%;
+}
+#mon-parcours .titre-parcours {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin: 0;
+}
+#mon-parcours .trait {
+  display: block;
+  border-top: 1px solid rgba(73, 56, 45, 0.3);
+  margin-top: 2em;
+}
+#mon-parcours .diplome {
+  display: grid;
+  grid-template-columns: 140px 1fr 35%;
+  align-items: center;
+  padding: 2em 0;
+  border-bottom: 1px solid rgba(73, 56, 45, 0.3);
+}
+#mon-parcours .diplome .numero {
+  align-self: start;
+  margin: 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+#mon-parcours .diplome .titre .annee {
+  margin: 0 0 0.3em 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+}
+#mon-parcours .diplome .titre h3 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-weight: normal;
+  font-size: 3.2em;
+  line-height: 1;
+}
+#mon-parcours .diplome .ecole .lieu {
+  margin: 0 0 0.5em 0;
+  font-size: 15px;
+  font-weight: bold;
+}
+#mon-parcours .diplome .ecole .detail {
+  margin: 0;
+  font-size: 15px;
+  color: #8a7565;
+}
+
+#parcours {
+  margin-top: 2em;
+  cursor: pointer;
+}
+
+.trait {
+  width: 100%;
+  display: block;
+  border-top: 1px solid rgba(73, 56, 45, 0.3);
+}
+
+.expertises {
+  padding: 3em 2em;
+  background-color: #eee6da;
+}
+.expertises .titre-expertises {
+  margin: 0 0 3em 0;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.expertises .liste-expertises {
+  display: flex;
+  flex-direction: column;
+}
+.expertises .expertise {
+  display: grid;
+  grid-template-columns: 235px 1fr;
+  align-items: end;
+  border-bottom: 1px solid rgba(73, 56, 45, 0.3);
+  cursor: pointer;
+}
+.expertises .expertise .numero {
+  margin: 0 0 1.2em 0;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+.expertises .expertise h2 {
+  margin: 0;
+  font-family: "Instrument Serif", serif;
+  font-weight: normal;
+  font-size: 5em;
+  line-height: 1.1;
+  transition: transform 400ms ease, color 400ms ease;
+  padding-bottom: 0.5em;
+}
+.expertises .expertise:hover h2 {
+  transform: translateX(40px);
+  font-style: italic;
+  color: #ad7657;
+}
+
+.pied-de-page {
+  padding: 3em 2em 2em;
+  background-color: #785a48;
+  color: #eee6da;
+}
+.pied-de-page .trait-footer {
+  display: block;
+  border-top: 1px solid rgba(238, 230, 218, 0.5);
+}
+.pied-de-page .contenu-footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-top: 2em;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.pied-de-page .contenu-footer p {
+  margin: 0;
+}
+.pied-de-page .contenu-footer a {
+  color: #eee6da;
+  text-decoration: none;
+  transition: color 300ms ease;
+}
+.pied-de-page .contenu-footer a:hover {
+  color: #e0a56f;
+}
+.pied-de-page .liens-footer {
+  display: flex;
+  gap: 2em;
+}
+.pied-de-page .retour-haut {
+  justify-self: end;
+  color: #e0a56f;
 }
 
 /*# sourceMappingURL=style.css.map */
